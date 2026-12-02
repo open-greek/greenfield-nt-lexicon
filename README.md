@@ -16,7 +16,7 @@ lookup key while their source sections remain labeled.
 ## Build
 
 Requirements are Python 3.11+, `lxml`, and
-[Kindling](https://github.com/ciscoriordan/kindling) 0.19 or newer.
+[Kindling](https://github.com/open-greek/kindling) 0.19 or newer.
 
 ```bash
 python3 -m venv .venv
